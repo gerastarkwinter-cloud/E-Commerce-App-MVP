@@ -1,0 +1,1 @@
+import{F as o}from"./chunk-FVVQH6CC.js";var c=class n{transform(r,t=15){if(!r)return"";let e=r.trim();if(e.length<t)return e;let i=e.slice(0,t),s=i.lastIndexOf(" ");return s>0?i.slice(0,s):i}static \u0275fac=function(t){return new(t||n)};static \u0275pipe=o({name:"shortDescriptionPipe",type:n,pure:!0})};export{c as a};
